@@ -1,1 +1,1 @@
-SmartThings Device SDK
+SmartThings Device SDK Reference
