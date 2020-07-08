@@ -1,1 +1,1 @@
-[Get ready to commercialize your devices](https://github.com/SmartThingsCommunity/st-device-sdk-c-ref/wiki/Get-ready-to-commercialize-your-devices)
+* [Get ready to commercialize your devices](https://github.com/SmartThingsCommunity/st-device-sdk-c-ref/wiki/Get-ready-to-commercialize-your-devices)
