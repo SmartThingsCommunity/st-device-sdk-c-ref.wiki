@@ -87,6 +87,5 @@ This document describe how to customize UI - especially range of values.
 
 6. You can find more information from below links
    * https://community.smartthings.com/t/custom-capability-and-cli-developer-preview/197296
-   * https://github.com/SmartThingsCommunity/smartthings-cli/wiki/Capability-Presentations 
-   * https://github.com/SmartThingsCommunity/smartthings-cli/wiki/Device-Configurations 
-   * https://github.com/SmartThingsCommunity/smartthings-cli/wiki/Presentation-Display-Types 
+   * https://smartthings.developer.samsung.com/docs/Capabilities/capabilities.html#Capability-Presentations 
+   * https://smartthings.developer.samsung.com/docs/Capabilities/capabilities.html#Display-Types 
