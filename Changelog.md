@@ -3,6 +3,8 @@
   iot-core version 1.4.2  
 * App  
   none  
+* BSP  
+  none  
 * Document  
   getting_started.md updated
 * Tools  
