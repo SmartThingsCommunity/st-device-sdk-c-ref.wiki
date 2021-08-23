@@ -5,3 +5,6 @@ Device Development
 UI customize
  - [Range](https://github.com/SmartThingsCommunity/st-device-sdk-c-ref/wiki/How-to-customize-UI-%231-(range)) 
  - [List items](https://github.com/SmartThingsCommunity/st-device-sdk-c-ref/wiki/How-to-customize-UI-%232-(list-items))
+
+Troubleshooting
+ - ["My Testing Device" isn't shown](https://github.com/SmartThingsCommunity/st-device-sdk-c-ref/wiki/%5BTroubleshooting%5D-%22My-Testing-Device%22-isn't-shown)
