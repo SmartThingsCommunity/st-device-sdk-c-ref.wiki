@@ -161,7 +161,7 @@ static void send_dust_level(int value_number)
 ```
 
 ### Step 4: Update build configuration to include added capability sample source code
-The added source code should be part of your application's by updating build configuration.
+The added source code should be part of your application by updating build configuration.
 
 e.g. Adding `caps_dustSensor.c` to `apps/esp32/switch_example/main/CMakeLists.txt` in case of esp32 switch_example application.
 ```diff
