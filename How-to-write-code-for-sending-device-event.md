@@ -36,7 +36,7 @@ Developer can decide whether to use APIs or Macros. But as you can see from belo
 There are another useful files in `iot-core > src > include > caps` for sending events.  
 
 Let's think about sending **dustLevel** event of **Dust Sensor** capability for example.
-The first thing you need to do is finding the definition of **Dust Sensor** capability from [API-ref document](https://smartthings.developer.samsung.com/docs/api-ref/capabilities.html#Dust-Sensor)
+The first thing you need to do is finding the definition of **Dust Sensor** capability from [API-ref document](https://developer-preview.smartthings.com/docs/devices/capabilities/capabilities-reference#dustSensor)
 ```json
 {
     "id": "dustSensor",
