@@ -8,3 +8,6 @@ UI customize
 
 Troubleshooting
  - ["My Testing Device" isn't shown](https://github.com/SmartThingsCommunity/st-device-sdk-c-ref/wiki/%5BTroubleshooting%5D-%22My-Testing-Device%22-isn't-shown)
+
+Tip
+ - ["Use of CPP on ESP8266 examples"](./%5BTip%5D-Use-of-CPP-on-ESP8266-examples)
