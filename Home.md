@@ -14,3 +14,4 @@ Troubleshooting
 
 Tip
  - ["Use of CPP on ESP8266 examples"](./%5BTip%5D-Use-of-CPP-on-ESP8266-examples)
+ - ["How to use Device Preferences"](./How-to-use-device-preferences)
