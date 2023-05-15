@@ -75,7 +75,7 @@ You need to do everything which is mentioned at [getting started](https://github
   user@system:~$ smartthings deviceprofiles:update {Profiles Id} -i {filename}.yaml
   ```
 - Write *Device Preference* handler callback function to your device app.  
-  As you can see [light_example](https://github.com/SmartThingsCommunity/st-device-sdk-c-ref/blob/develop/apps/esp32/light_example/main/main.c#L249-L264) code block, You can get message from `iot-core` with `iot_noti_cb`. `IOT_NOTI_TYPE_PREFERENCE_UPDATED` message would be called when after connect to cloud and whenever the value has changed.
+  As you can see [light_example](https://github.com/SmartThingsCommunity/st-device-sdk-c-ref/blob/develop/apps/esp32/light_example/main/main.c#L249-L265) code block, You can get message from `iot-core` with `iot_noti_cb`. `IOT_NOTI_TYPE_PREFERENCE_UPDATED` message would be called when after connect to cloud and whenever the value has changed.
   Below is a simple handler example which prints the "reverse" preference's boolean value.
   ```c
   static void iot_noti_cb(iot_noti_data_t *noti_data, void *noti_usr_data)
