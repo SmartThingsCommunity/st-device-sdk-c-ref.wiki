@@ -11,7 +11,7 @@ Because *Developwer Workspace* doesn't support a *Device Preference*, Developers
 Please visit [SmartThings Developers website](https://developer.smartthings.com/docs/sdks/cli/introduction) for more details.
 
 # How to add *Device Preferences* to direct connected devices
-This is an examples for adding "reverse" preference - one of [standard device preferences](https://developer.smartthings.com/docs/devices/preferences#device-preferences-reference) - to [light_example](https://github.com/SmartThingsCommunity/st-device-sdk-c-ref/tree/develop/apps/esp32/light_example) project.
+This is an examples for adding "reverse" preference - one of [standard device preferences](https://developer.smartthings.com/docs/devices/preferences#device-preferences-reference) - to [switch_example](https://github.com/SmartThingsCommunity/st-device-sdk-c-ref/tree/develop/apps/esp32/switch_example) project.
 
 ## *Deploy to test* device on Developer Workspace
 > **NOTE**: Please use *iot-core* version `v1.8.7` or above.
