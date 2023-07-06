@@ -3,16 +3,7 @@
 
 ```bash
 user@linux:~/st-device-sdk-c-ref$ python3 setup.py esp32c3
-Update submodule /home/user/st-device-sdk-c-ref/iot-core
-Submodule 'iot-core' (https://github.com/SmartThingsCommunity/st-device-sdk-c.git) registered for path 'iot-core'
-Cloning into '/home/user/st-device-sdk-c-ref/iot-core'...
-Submodule path 'iot-core': checked out '65dd09d46ac95d4194164ae27ab8b4276fe347ae'
-HEAD is now at 65dd09d Merge pull request #131 from SmartThingsCommunity/_update_v_1_8_10
-Update submodule /home/user/st-device-sdk-c-ref/bsp/esp32c3
-Submodule 'bsp/esp32c3' (https://github.com/espressif/esp-idf.git) registered for path 'bsp/esp32c3'
-Cloning into '/home/user/st-device-sdk-c-ref/bsp/esp32c3'...
-Submodule path 'bsp/esp32c3': checked out '2e74914051d14ec2290fc751a8486fb51d73a31e'
-HEAD is now at 2e74914051 versions: Update version to 4.3.1
+...
 sh: 1: python: not found
 
 Usage: python setup.py [BSP_NAME]
